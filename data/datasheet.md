@@ -2,7 +2,7 @@
 
 ## Sources
 
-- **Open Pet Food Facts** (`https://world.openpetfoodfacts.org`), categories `dog-foods` and `cat-foods`, fetched via the public v2 search API by `data/scripts/build_dataset.py`.
+- **Open Pet Food Facts** (`https://world.openpetfoodfacts.org`), categories `en:dog-food` / `en:cat-food`, pulled from the full JSONL dump (`openpetfoodfacts-products.jsonl.gz`) by `data/scripts/build_dataset.py` (default `--source dump`; `--source api` uses the paginated v2 search API, which anonymous clients can only page 1,000 results per query).
 - License: Open Database License (ODbL) 1.0. Raw API responses are cached under `data/raw/` (gitignored); each processed record carries a `source_url` back to its product page.
 
 ## Record fields

@@ -12,10 +12,12 @@ Fine-tune an open-weights LLM (via Thinking Machines' Tinker API) to extract str
 
 ```bash
 pip install -r requirements.txt
-python data/scripts/build_dataset.py --target-count 1000
+python data/scripts/build_dataset.py --target-count 1000   # streams the OFF JSONL dump (use --source api for the paginated API)
 python data/scripts/validate_labels.py data/processed/train.jsonl data/processed/val.jsonl data/processed/test.jsonl
 pytest tests/ -v
 ```
+
+Current pull: 835 records (595 train / 125 val / 115 test, 324 brands), seed 42 — see `data/processed/manifest.json`.
 
 ### Layout
 

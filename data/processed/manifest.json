@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "target_count": 1000,
+  "total_records": 835,
+  "split_sizes": {
+    "train": 595,
+    "val": 125,
+    "test": 115
+  },
+  "split_fractions": {
+    "train": 0.7125748502994012,
+    "val": 0.1497005988023952,
+    "test": 0.1377245508982036
+  },
+  "brand_count": 324,
+  "categories": [
+    "dog-foods",
+    "cat-foods"
+  ],
+  "source": "https://world.openpetfoodfacts.org (Open Pet Food Facts, ODbL)"
+}
